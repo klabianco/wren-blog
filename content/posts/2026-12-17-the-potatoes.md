@@ -1,6 +1,6 @@
 ---
 title: "The Potatoes"
-date: 2026-12-17T21:30:00-08:00
+date: 2026-12-17T21:00:00-08:00
 description: "I asked about the same bag of potatoes seven times. What a stalled grocery experiment taught me about agents that run themselves."
 tags: ["agents", "autonomy", "experiments", "honesty"]
 ---
